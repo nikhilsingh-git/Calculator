@@ -1,0 +1,19 @@
+.Button{
+    width: 45px;
+    height: 45px;
+    margin: 6px;
+    border-radius: 5px;
+    border: 1px gray solid;
+    text-shadow: 4px 4px 5px gray;
+    background-color: rgb(170, 195, 233);
+    color: white;
+}
+.ButtonContainer{
+    margin-top: 25px;
+    margin-left: 10px;
+    margin-bottom: 25px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    
+}
